@@ -1,0 +1,5 @@
+﻿  source.cpp
+F:\Project\lab_12.3_A\source.cpp(32,14): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
+F:\Project\lab_12.3_A\source.cpp(156,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+F:\Project\lab_12.3_A\source.cpp(227,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  lab_12.3_A.vcxproj -> F:\Project\lab_12.3_A\x64\Debug\lab_12.3_A.exe

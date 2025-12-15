@@ -1,0 +1,14 @@
+﻿  pch.cpp
+  UnitTest12.3_А.cpp
+F:\Project\lab_12.3_A\source.cpp(32,14): warning C4244: 'initializing': conversion from 'std::streamoff' to 'int', possible loss of data
+  (compiling source file '/UnitTest12.3_А.cpp')
+  
+F:\Project\lab_12.3_A\source.cpp(156,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest12.3_А.cpp')
+  
+F:\Project\lab_12.3_A\source.cpp(227,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest12.3_А.cpp')
+  
+     Creating library F:\Project\lab_12.3_A\x64\Debug\UnitTest12.3_А.lib and object F:\Project\lab_12.3_A\x64\Debug\UnitTest12.3_А.exp
+LINK : warning LNK4232: name UnitTest12.3_А.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest12.3_А.vcxproj -> F:\Project\lab_12.3_A\x64\Debug\UnitTest12.3_А.dll
